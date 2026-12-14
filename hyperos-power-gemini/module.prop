@@ -1,0 +1,6 @@
+id=hyperos-power-gemini
+name=HyperOS 长按电源键唤起 Gemini 持久化
+version=v1.0
+versionCode=1
+author=Antigravity
+description=修复 HyperOS 3.0 重启后 PowerKeyRule 覆盖 power_button_long_press 导致长按电源键唤起 Google Gemini 失效的问题。
